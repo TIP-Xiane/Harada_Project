@@ -1,0 +1,1 @@
+{ "name": "Harada planner", "short_name": "Harada", "start_url": "./", "display": "standalone", "background_color": "#f3f5f4", "theme_color": "#1f2a52", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
